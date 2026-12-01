@@ -1,0 +1,5 @@
+# MERCY: the website is this folder as it is (no build step).
+# netlify/functions holds the leaderboard program that runs on Netlify.
+[build]
+  publish = "."
+  functions = "netlify/functions"
